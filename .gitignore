@@ -1,0 +1,14 @@
+state.json
+session.json
+logs/
+claims/
+proofs/
+results/
+runner/
+done.json
+token.txt
+CLAIM-BOARD.md
+peer_seen.txt
+STOP
+__pycache__/
+*.pyc
